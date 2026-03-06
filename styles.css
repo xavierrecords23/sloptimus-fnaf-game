@@ -1,0 +1,137 @@
+.movementButton{
+  position:absolute;
+  width:120px;
+  height:400px;
+  background-color:orange;
+  opacity: 1;
+  color:black;
+}
+
+.movementButton:hover{
+background-color:gray;  
+
+}
+
+
+
+.CamDrawingH{
+  position:absolute;
+  width:40px;
+  height:10px;
+  border:1px;
+  border-style:solid;
+  border-color:white;
+  background-color:black;
+  z-index: 0;
+  
+}
+
+#MainGame{
+position: absolute;  /* keep  current positioning */
+  height: 600px;
+  width: 800px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display:none;
+
+  overflow: hidden;   /* THIS hides anything outside the #MainGame box */
+  border-style: solid;
+  border-color: green;
+}
+
+
+#Camera1{
+  position:absolute;
+  left:20px;
+  top:33px;
+    border-style:solid;
+  background-color:gray;
+  color:black;
+  opacity: 0.7;
+  z-index: 2;
+  border-color:white;
+}
+#Camera2{
+  position:absolute;
+  top:91px;
+  left:10px:
+    border-style:solid;
+  background-color:gray;
+  color:black;
+  opacity: 0.7;
+    z-index: 2;
+  border-color:white;
+
+}
+#Camera3{
+  position:absolute;
+  border-style:solid;
+  background-color:gray;
+  color:black;
+  opacity: 0.7;
+    z-index: 2;
+top:63px;  
+right:28px;
+    border-color:white;
+
+}
+
+.CamDrawingV{
+  position:absolute;
+  width:10px;
+  height:35px;
+  border:1px;
+  border-style:solid;
+  border-color:white;
+  background-color:black;
+}
+#CANVAS{
+  
+  border-style:solid;
+  border-color:orange;
+  height: 700px;
+  width: 800px;
+  position:absolute;
+      left:50vw;
+  top:50vh;
+  transform: translate(-50%, -50%);
+}
+
+
+#cameraMapping{
+  position:absolute;
+  right:20px;
+  top:20px;
+  min-height:200px;
+  width:200px;
+  background-color:black;
+  opacity:0.6;
+  display:none;
+}
+
+
+#movement1{
+   bottom:0%;
+left:0%;
+
+z-index: 3;
+  
+}
+
+#movement2{
+   bottom:0%;
+right:0%;
+z-index: 3;
+}
+#text{
+  z-index: 9;
+}
+
+#images{
+  position:absolute;
+  top:0;
+  left:0;
+  width:800px;
+  height:600px;
+}
