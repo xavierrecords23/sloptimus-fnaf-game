@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body style="background-color:black;">
+    
+<div id="CANVAS">
+  <div id="lobby"> 
+ <h1 style="position:absolute; color:white; left:30%; top:40px; transform: translateX(-50%);">Five Nights at Sloptimus's <span style="position:absolute; left:70px; top:50px;">Run</span></h1>
+  <button onclick="NewGame()" style="color:black; background-color:white; height:30px; width:150px; position:absolute; right:0px; top:150px; ">  New Game</button>
+  
+  </div>
+  <div id="MainGame">
+      <button onclick="Buttonleft()" id="movement1" class="movementButton"><h1><----</h1> </button>
+            <button onclick="Buttonright()" id="movement2" class="movementButton"><h1> ----></h1> </button>
+    <div id="images">
+<img id="room1img" src="SloppyStage.png">  </div> 
+<h1 id="lefttext"> hi</h1>
+    
+<div id="cameraMapping">
+<!-- camera buttons--> 
+<button onclick="CamChange1()" id="Camera1"> cam 1</button>  
+  <button id="Camera2"> cam 2</button>  
+<button id="Camera3"> cam 3</button>  
+
+
+<!-- lines for the cameras mostly used for mapping-->
+
+<div style="top:67px; left:40px; width:79px" class="CamDrawingH"> </div>
+<div style="top:55px; left:35px" class="CamDrawingV"></div>
+  
+  
+</div>
+</div>
+</div>
+      <script src="script.js"></script>
+  </body>
+</html>
